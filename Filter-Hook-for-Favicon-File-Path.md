@@ -1,0 +1,16 @@
+On default checks the plugin the active Theme directory for the `favicon.ico`. If you use a theme, there have a other structure or a Multisite with different Sites with the same theme, the use the filter hook fir define the favicon path. See the follow example. Use it to create a custom plugin for your requirements.
+
+```php
+add_filter( 'multisite_enhancements_favicon_path', 'bcuk_favicon_path' );
+/**
+ * Tell Multisite Enhancements plugin where to find favicon in Genesis child themes.
+ *
+ * @return string File path to favicon file.
+ */
+function bcuk_favicon_path() {
+    return '/images/favicon.ico';
+}
+```
+
+### Historie
+Included via [Pull Request #6](https://github.com/bueltge/WordPress-Multisite-Enhancements/pull/6)

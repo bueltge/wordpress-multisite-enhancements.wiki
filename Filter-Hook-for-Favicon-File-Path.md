@@ -1,4 +1,6 @@
-On default checks the plugin the active Theme directory for the `favicon.ico`. If you use a theme, there have a other structure or a Multisite with different Sites with the same theme, the use the filter hook fir define the favicon path. See the follow example. Use it to create a custom plugin for your requirements.
+On default checks the plugin the active Theme directory for the `favicon.ico`.
+
+If you use a theme, there have a other structure or a Multisite with different Sites with the same theme, the use the filter hook fir define the favicon path. See the follow example. Use it to create a custom plugin for your requirements.
 
 ```php
 add_filter( 'multisite_enhancements_favicon_path', 'bcuk_favicon_path' );

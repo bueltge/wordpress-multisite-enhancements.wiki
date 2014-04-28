@@ -25,4 +25,5 @@ function bcuk_favicon_path() {
 ```
 
 ### Historie
-Included via [Pull Request #6](https://github.com/bueltge/WordPress-Multisite-Enhancements/pull/6)
+Included via [Pull Request #6](https://github.com/bueltge/WordPress-Multisite-Enhancements/pull/6) by @GaryJones
+Released in Version 1.0.5

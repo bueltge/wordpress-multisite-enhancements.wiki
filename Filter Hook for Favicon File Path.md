@@ -33,10 +33,11 @@ Released in Version 1.0.5
 ```php
 add_filter( 'multisite_enhancements_favicon_path', 'fb_favicon_path', 10, 3 );
 function fb_favicon_path($default, $id, $path_type) {
+        
 	$path = '';
-	switch ($path_type) {
+	switch ( $path_type ) {
 		case 'dir':
-			$path = $_SERVER['DOCUMENT_ROOT'].'/';
+			$path = $_SERVER['DOCUMENT_ROOT'] . '/';
 		break;
 		case 'url':
 		default:
@@ -44,8 +45,8 @@ function fb_favicon_path($default, $id, $path_type) {
 		break;
 	}
 	
-	if (get_blog_option($id, 'stylesheet') == 'dynamik-gen') {
-		return $path.'wp-content/uploads/sites/'.$id.'/dynamik-gen/theme/images/favicon.png';
+	if ( 'dynamik-gen' === get_blog_option( $id, 'stylesheet' ) ) {
+		return $path . 'wp-content/uploads/sites/ ' . $id . '/dynamik-gen/theme/images/favicon.png';
 	} else {
 		return $default;
 	}

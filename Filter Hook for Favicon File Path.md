@@ -31,6 +31,13 @@ Released in Version 1.0.5
 
 ### Extended Example
 ```php
+/**
+ * Plugin Name: Set my custom Favicon Path
+ * Description: Example filter function for plugin or theme (this is for a CobaltApps Dynamik theme)
+ * Version:     0.0.2
+ * Author:      JoryHogeveen
+ * Author URI:  https://github.com/JoryHogeveen
+ */
 add_filter( 'multisite_enhancements_favicon_path', 'fb_favicon_path', 10, 3 );
 function fb_favicon_path($default, $id, $path_type) {
         

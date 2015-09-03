@@ -6,7 +6,7 @@ defined in `multisite-enhancements.php`
  1. `multisite_enhancements_autoload`
    
     * Filter to reduce the files there load automatically on init of the plugin
-    * @type array
+    * `@type array`
 
 ### Add Favicon, change Admin Bar 
 defined in inc/autoload/class-add-admin-favicon.php`
@@ -14,12 +14,12 @@ defined in inc/autoload/class-add-admin-favicon.php`
  1. `multisite_enhancements_sites_limit`
     
     * Filter hook to change the value for get sites inside the network.
-    * @type integer
+    * `@type integer`
 
  2. `multisite_enhancements_favicon`
     
     * List of hooks, there add the markup of the favicon
-    * @type array
+    * `@type array`
    
  3. `multisite_enhancements_add_favicon`
     

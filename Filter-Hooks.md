@@ -40,7 +40,6 @@ defined in inc/autoload/class-add-admin-favicon.php`
     
     * Filter the file path to the favicon file.
     * `@type string`
-    
     * Optional parameters:
       * When using a different directory than the stylesheet use the `$blog_id` and `$path_type`
       * `@type integer $blog_id`

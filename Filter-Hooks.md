@@ -43,6 +43,7 @@ defined in inc/autoload/class-add-admin-favicon.php`
     
     Optional parameters:
     When using a different directory than the stylesheet use the `$blog_id` and `$path_type`
+
     `@type integer $blog_id`
     `@type string $path_type = 'url' -> use URL for the location as a URL`
     `@type string $path_type = 'dir' -> use URL for the location in the server, used to check if the file exists`

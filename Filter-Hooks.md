@@ -13,8 +13,8 @@ defined in inc/autoload/class-add-admin-favicon.php`
 
  1. `multisite_enhancements_sites_limit`
     
-    Filter hook to change the value for get sites inside the network.
-    @type integer
+    * Filter hook to change the value for get sites inside the network.
+    * @type integer
 
  2. `multisite_enhancements_favicon`
     

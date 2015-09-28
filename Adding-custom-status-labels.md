@@ -1,12 +1,13 @@
-_**Not yet available:**_
+_**Currently only on the dev version, available on github:**_
 
 Add a simple icon for when the Super Cache module is disabled for the website.
 
-	add_filter('multisite_enhancements_status_label', 'custom_site_status_labels', 10, 2);
-	function custom_site_status_labels($string, $blog) {
+```php
+	add_filter( 'multisite_enhancements_status_label', 'custom_site_status_labels', 10, 2 );
+	function custom_site_status_labels( $string, $blog) {
 	
 		// change the default labels
-		$string = str_replace('dashicons-dismiss', 'dashicons-hidden', $string);
+		$string = str_replace( 'dashicons-dismiss', 'dashicons-hidden', $string );
 	
 		// Get the blog ID
 		$site_id = (int) $blog->userblog_id;
@@ -26,3 +27,4 @@ Add a simple icon for when the Super Cache module is disabled for the website.
 		// Allways return the default if something else isn't returned before.
 		return $string;
 	}
+```

@@ -6,3 +6,4 @@ See below the unordered list of content inside the wiki.
 * [Large Network Problem](https://github.com/bueltge/wordpress-multisite-enhancements/wiki/Large-Network-Problem)
 * [Filter Hook to Adding Custom Status Labels](https://github.com/bueltge/wordpress-multisite-enhancements/wiki/Filter-Hook-to-adding-custom-status-labels)
 * [All Filter Hooks](https://github.com/bueltge/wordpress-multisite-enhancements/wiki/Filter-Hooks)
+* [Toogle Features](https://github.com/bueltge/wordpress-multisite-enhancements/wiki/Remove-features)

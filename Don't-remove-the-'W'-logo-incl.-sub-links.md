@@ -7,4 +7,4 @@ add_filter( 'multisite_enhancements_remove_wp_admin_bar', function() { return fa
 ```
 
 Without W-logo
-![Without W logo](./wordpress-multisite-enhancements/assets/noW.png       )
+![Without W logo](https://raw.githubusercontent.com/bueltge/wordpress-multisite-enhancements/master/assets/noW.png)

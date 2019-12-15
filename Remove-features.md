@@ -2,8 +2,7 @@ The plugin have no UI, settings area to deactivate features.
 
 But all features are stored in a class, directory `inc/autoload` and the plugin has a filter to remove features or add custom functionalities.
 
-The follow source demonstrate it. It remove the favicon feature, his class.
-The plugin is also [inside the repository](https://github.com/bueltge/wordpress-multisite-enhancements/blob/master/example-remove-features.php) for simple usage, as starter w/e.
+The following source demonstrates it. It removes the favicon feature, his class.
 
 ```php
 <?php

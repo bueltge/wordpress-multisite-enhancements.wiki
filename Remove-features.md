@@ -39,7 +39,7 @@ add_filter( 'multisite_enhancements_autoload', function ( $files ) {
 //	unset( $files[ 'class-change-footer-text.php' ] );
 //	unset( $files[ 'class-core.php' ] );
 //	unset( $files[ 'class-filtering-themes.php' ] );
-//	unset( $files[ 'class-multisite-add-new-plugins.php' ] );
+//	unset( $files[ 'class-multisite-add-new-plugin.php' ] );
 //	unset( $files[ 'core.php' ] );
 
 	return $files;
